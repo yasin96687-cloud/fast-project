@@ -1,0 +1,367 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+/*  Header  */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+}
+
+.logo img {
+  width: 240px;
+}
+
+nav a {
+  text-decoration: none;
+  font-size: 18px;
+  color: #000;
+  margin: 0 15px;
+}
+
+nav a:hover {
+  color: #ff6600;
+}
+
+.btn a {
+  text-decoration: none;
+  font-size: 18px;
+  margin-left: 20px;
+}
+
+.btn-2 {
+  background: #ff6600;
+  padding: 8px 15px;
+  border-radius: 15px;
+  color: #fff;
+}
+
+/*  Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 8%;
+  gap: 40px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  font-size: 60px;
+  font-weight: 900;
+  color: #0b1b35;
+  line-height: 1.1;  
+}
+
+.hero-text p {
+  margin: 20px 0;
+  font-size: 22px;
+  color: #000;
+}
+
+.play-btn button {
+  padding: 10px 22px;
+  background: #ff6600;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/*  Image */
+.hero-image-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 350px;
+}
+
+.main-hero-img {
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  object-fit: contain;
+}
+/*  Fast Card */
+.small-title { 
+  font-size: 14px;
+  color: #8A898E;
+}
+.line {
+  font-size: 40px;
+  color: #0B1B35;
+  letter-spacing: 0%;
+}
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+  gap: 30px;
+  gap: 30px;
+  padding: 20px 8%;
+}
+
+
+.main-contenar {
+  width: 100%;
+  background-color: #ffffff;
+  justify-items: center;
+  border-radius: 25px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.3); 
+  top: 20px; 
+}
+ .main h2 {
+  font-weight: 400px;
+  color: #000;
+  font-size: 30px;
+  margin: 25px 0;
+ }
+.main p {
+  font-size: 18px;
+  font-weight: 400;
+  margin: 25px 0;
+  text-align:center;
+  line-height: 1.4;
+}
+.card-btn {
+  padding: 10px 30px;
+  background: #ff6600;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  font-size: 15px;
+  cursor: pointer;
+}
+.card-btn:hover {
+  background: #6c5ce7;
+  transition:all 0.3s ease;
+}
+/* Fast Card End  */
+
+.main-1 {
+  display: flex;
+  justify-items: center;
+  gap: 60px;
+  padding: 20px 8%;
+  margin: 60px;
+}
+.text-h {
+  font-size: 22px;
+  color: #1E0E62;
+  margin: 40px 0;
+}
+.text-p {
+font-size: 16px;
+color:#15143966;
+opacity: 0.6;
+margin-bottom: 50px;
+}
+.main-1 button {
+  background: white;
+  padding: 5px 20px;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-size: 16px;
+}
+.video-main {
+  width: 100%;
+}
+ /* end 2 card */
+ /* Testmonials Contents */
+.main-claind {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  padding: 20px 15%;
+  gap: 60px; 
+}
+.claind-contents {
+  display: flex;
+  align-items: self-start;
+  text-align: left;
+  gap: 10px;
+  line-height: 1.6;
+}
+.claind-contents img {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px; 
+  margin-right: 10px;
+  object-fit: cover;
+  margin-right: 25px;
+} 
+.item-content p {
+  font-size: 15px;
+  color:#0B1B35;
+  font-weight: 500;  
+  margin-bottom: 20px;
+}
+
+.name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #bdc3c7;
+}
+/* End Testmonials Contents */
+/* Team Card Start */
+.team-card {
+  display: flex;
+  justify-content: center;
+  padding: 20px 8%;
+  gap: 20px;
+}
+.team-box {
+  width: 100%;           
+  padding: 30px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 60px;
+}
+.card-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+}
+.team-card h3 {
+ font-size: 22px;
+ line-height: 32px;
+ color: #1E0E62;
+ margin: 15px 0;
+}
+.team-card p {
+  font-size: 14px;
+  letter-spacing: 2px;
+  line-height: 26px;
+  color:#15143966;
+}
+ /* Team Card End */ 
+/* Subscribe Our Newsleter section */
+.subscribe-contenar {
+  display: grid;
+  flex-wrap: wrap;
+  grid-template-columns: 1fr 3fr;
+  padding: 20px 8%;
+}
+.subscribe-contenar img {
+  width: 100%;
+  max-width: 421px;
+  height: auto;
+}
+.contenar-text p {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+  margin-bottom: 50px;
+}
+.contenar-text input {
+  width: 100%;
+  max-width: 700px;
+  height: 45px;
+  font-size: 24px;
+  line-height: 28px;
+  border: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  border-radius: 49px;
+  padding: 10px 30px;
+  margin-bottom: 50px;
+  outline:none;
+}
+.subscribe-btn {
+   width: 100%;
+   height: 40px;
+   font-size: 18px;
+   background: rgba(255, 102, 0, 1);
+   color: #fff;
+   border-radius: 8px;
+   border: none; 
+   cursor: pointer;
+}
+.subscribe-btn:hover {
+  background: #6c5ce7;
+  transition:all 0.3s ease;
+}
+/* End Subscribe Our Newsleter section */ 
+/* start Footer */
+.main-footer {
+  padding: 20px 8%;
+  background-color: #ffffff;
+  box-shadow:0 10px 30px rgba(0, 0, 0, 0.1)
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+}
+.footer-text {
+  font-size: 16px;
+  font-weight: 400;
+  color: rgba(30, 14, 98, 1);
+}
+.footer-nav {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  color: rgba(30, 14, 98, 1);
+  padding-bottom: 25px;
+}
+.footer-nav li a { 
+  text-decoration: none;
+  font-size: 16px;
+  color: #1E0E62;
+}
+.footer-nav li a:hover {
+  text-decoration: none;
+}
+.footer-bottom {
+  font-size: 16px;
+  line-height: 26px;
+  color: rgba(21, 20, 57, 0.4);
+  border-top: 1px solid rgba(235, 234, 237, 1);
+  padding-top: 25px;
+}
+/* End Footer Section */
+/* Media Queries (Responsive)  */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    .main-1 {
+        flex-direction: column;
+        margin: 20px;
+        gap: 30px;
+    }
+    .footer-top {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+}
